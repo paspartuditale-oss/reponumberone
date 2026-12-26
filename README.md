@@ -234,4 +234,4 @@ bash installa.sh
 <pre><code class="language-bash">bash disinstalla.sh
 </code></pre>
 <h2>Licenza</h2>
-<p>MIT, vedi il file <code>LICENSE</code>.</p></body></html>
+<p>MIT, vedi il file <code>LICENSE</code>.</p></body></html>https://paypal.me/nessuno186folgore
