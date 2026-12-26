@@ -1,4 +1,4 @@
-[ScanVoce README(1).html](https://github.com/user-attachments/files/36874622/ScanVoce.README.1.html)
+[ScanVoce README(1).html](https://github.com/user-attachments/files/36874622/ScanVoce.README.1.html)   https://paypal.me/nessuno186folgore
 # reponumberone
 descrive ripondendo alle domande vocali e scritte sui requsiti e configurazione dei sistemi debbian e  linux mint
 <!doctype html><html lang="it"><head><meta charset="utf-8">
